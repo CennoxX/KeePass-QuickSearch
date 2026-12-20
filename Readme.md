@@ -7,6 +7,7 @@ QuickSearch is a search plugin for [KeePass 2](http://www.KeePass.info), designe
 - [Development](#development)
 - [Changelog](#changelog)
 - [Credits](#credits)
+- [License](#license)
 - [Contact](#contact)
 
 ## Usage
@@ -215,6 +216,17 @@ Original version by [Gordon Venem](https://profon.wordpress.com/quicksearch/)<br
 With contributions by [Dominik Reichl](https://sourceforge.net/u/dreichl/profile/), [Alex Vallat](https://sourceforge.net/u/alexvallat/profile/) and [Laurens von Assel](https://github.com/biolauri)<br />
 Current development by [CennoxX](https://github.com/CennoxX/)<br />
 Icons by David Vignoni, licensed under [LGPL 2.1](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html)
+
+## License
+QuickSearch contains code under different terms. See [LICENSE](LICENSE) for details.
+
+- **Original code** by Gordon Venem: The original author never released QuickSearch under a license, so no license is granted for these parts. He agreed to its further development under the condition that the source code of changed versions is published:
+  - On 2014-11-25, in the [KeePass discussion forum on SourceForge](https://sourceforge.net/p/keepass/discussion/329221/thread/d8e1696d/#8156), he asked that the source code be provided whenever changes to his software are released.
+  - On 2015-12-16, when asked about moving the plugin to GitHub and continuing its development ([comment](https://profon.wordpress.com/quicksearch/#comment-842)), he raised no objection and only recommended replacing the icons ([reply](https://profon.wordpress.com/quicksearch/#comment-844)). The icons have since been replaced.
+- **Contributions by other authors** remain under the copyright of their respective authors.
+- **Modifications by CennoxX** are licensed under the [GNU General Public License v2.0 or later](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html) (`GPL-2.0-or-later`), the same license as KeePass.
+
+Contributions are accepted under `GPL-2.0-or-later`.
 
 ## Contact
 For questions, issues, or discussions, visit the [GitHub Issues page](https://github.com/CennoxX/keepass-quicksearch/issues) or check out the [GitHub Discussions page](https://github.com/CennoxX/keepass-quicksearch/discussions).

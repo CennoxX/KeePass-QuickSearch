@@ -1,4 +1,5 @@
-﻿namespace QuickSearch
+﻿// SPDX-License-Identifier: GPL-2.0-or-later
+namespace QuickSearch
 {
     public static class LocalizedStrings
     {
